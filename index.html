@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedShare</title>
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.inset-x-0{left:0;right:0}.bottom-0{bottom:0}.bottom-20{bottom:5rem}.right-1\.5{right:.375rem}.right-4{right:1rem}.top-1\.5{top:.375rem}.z-30{z-index:30}.z-50{z-index:50}.col-span-12{grid-column:span 12/span 12}.col-span-2{grid-column:span 2/span 2}.col-span-3{grid-column:span 3/span 3}.col-span-4{grid-column:span 4/span 4}.col-span-5{grid-column:span 5/span 5}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-4{margin-top:1rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-14{height:3.5rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-\[85vh\]{max-height:85vh}.min-h-screen{min-height:100vh}.w-1\.5{width:.375rem}.w-10{width:2.5rem}.w-14{width:3.5rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-5xl{max-width:64rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-sm{border-radius:.125rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77/var(--tw-border-opacity,1))}.border-amber-400\/30{border-color:rgba(251,191,36,.3)}.border-amber-600{--tw-border-opacity:1;border-color:rgb(217 119 6/var(--tw-border-opacity,1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254/var(--tw-border-opacity,1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211/var(--tw-border-opacity,1))}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175/var(--tw-border-opacity,1))}.border-rose-400{--tw-border-opacity:1;border-color:rgb(251 113 133/var(--tw-border-opacity,1))}.border-rose-500{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.border-rose-600{--tw-border-opacity:1;border-color:rgb(225 29 72/var(--tw-border-opacity,1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253/var(--tw-border-opacity,1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228/var(--tw-border-opacity,1))}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/15{border-color:hsla(0,0%,100%,.15)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-50\/70{background-color:rgba(255,251,235,.7)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-amber-500\/10{background-color:rgba(245,158,11,.1)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6/var(--tw-bg-opacity,1))}.bg-amber-700{--tw-bg-opacity:1;background-color:rgb(180 83 9/var(--tw-bg-opacity,1))}.bg-emerald-300{--tw-bg-opacity:1;background-color:rgb(110 231 183/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-50\/70{background-color:rgba(236,253,245,.7)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255/var(--tw-bg-opacity,1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255/var(--tw-bg-opacity,1))}.bg-indigo-50\/70{background-color:rgba(238,242,255,.7)}.bg-indigo-700{--tw-bg-opacity:1;background-color:rgb(67 56 202/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-rose-50\/70{background-color:rgba(255,241,242,.7)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-rose-950{--tw-bg-opacity:1;background-color:rgb(76 5 25/var(--tw-bg-opacity,1))}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254/var(--tw-bg-opacity,1))}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248/var(--tw-bg-opacity,1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255/var(--tw-bg-opacity,1))}.bg-sky-50\/70{background-color:rgba(240,249,255,.7)}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233/var(--tw-bg-opacity,1))}.bg-sky-700{--tw-bg-opacity:1;background-color:rgb(3 105 161/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-50\/50{background-color:rgba(248,250,252,.5)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-800\/80{background-color:rgba(30,41,59,.8)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/60{background-color:rgba(15,23,42,.6)}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241/var(--tw-bg-opacity,1))}.bg-teal-400{--tw-bg-opacity:1;background-color:rgb(45 212 191/var(--tw-bg-opacity,1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250/var(--tw-bg-opacity,1))}.bg-teal-50\/70{background-color:rgba(240,253,250,.7)}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166/var(--tw-bg-opacity,1))}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136/var(--tw-bg-opacity,1))}.bg-teal-700{--tw-bg-opacity:1;background-color:rgb(15 118 110/var(--tw-bg-opacity,1))}.bg-teal-950\/40{background-color:rgba(4,47,46,.4)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/10{background-color:hsla(0,0%,100%,.1)}.bg-white\/15{background-color:hsla(0,0%,100%,.15)}.bg-white\/20{background-color:hsla(0,0%,100%,.2)}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.bg-white\/80{background-color:hsla(0,0%,100%,.8)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-emerald-700{--tw-gradient-from:#047857 var(--tw-gradient-from-position);--tw-gradient-to:rgba(4,120,87,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-indigo-700{--tw-gradient-from:#4338ca var(--tw-gradient-from-position);--tw-gradient-to:rgba(67,56,202,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-teal-800{--tw-gradient-from:#115e59 var(--tw-gradient-from-position);--tw-gradient-to:rgba(17,94,89,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-teal-700{--tw-gradient-to:rgba(15,118,110,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#0f766e var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-emerald-700{--tw-gradient-to:#047857 var(--tw-gradient-to-position)}.to-teal-700{--tw-gradient-to:#0f766e var(--tw-gradient-to-position)}.p-1{padding:.25rem}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-1\.5{padding-bottom:.375rem}.pb-24{padding-bottom:6rem}.pl-4{padding-left:1rem}.pt-1{padding-top:.25rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:.05em}.text-amber-100\/80{color:hsla(48,96%,89%,.8)}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-emerald-100{--tw-text-opacity:1;color:rgb(209 250 229/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59/var(--tw-text-opacity,1))}.text-indigo-100{--tw-text-opacity:1;color:rgb(224 231 255/var(--tw-text-opacity,1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202/var(--tw-text-opacity,1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163/var(--tw-text-opacity,1))}.text-indigo-900{--tw-text-opacity:1;color:rgb(49 46 129/var(--tw-text-opacity,1))}.text-rose-100{--tw-text-opacity:1;color:rgb(255 228 230/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57/var(--tw-text-opacity,1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161/var(--tw-text-opacity,1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23/var(--tw-text-opacity,1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241/var(--tw-text-opacity,1))}.text-teal-300{--tw-text-opacity:1;color:rgb(94 234 212/var(--tw-text-opacity,1))}.text-teal-400{--tw-text-opacity:1;color:rgb(45 212 191/var(--tw-text-opacity,1))}.text-teal-50{--tw-text-opacity:1;color:rgb(240 253 250/var(--tw-text-opacity,1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110/var(--tw-text-opacity,1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89/var(--tw-text-opacity,1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.opacity-60{opacity:.6}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-sm,.shadow-xl{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-amber-100{--tw-ring-opacity:1;--tw-ring-color:rgb(254 243 199/var(--tw-ring-opacity,1))}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-amber-300:hover{--tw-border-opacity:1;border-color:rgb(252 211 77/var(--tw-border-opacity,1))}.hover\:border-indigo-300:hover{--tw-border-opacity:1;border-color:rgb(165 180 252/var(--tw-border-opacity,1))}.hover\:border-sky-300:hover{--tw-border-opacity:1;border-color:rgb(125 211 252/var(--tw-border-opacity,1))}.hover\:border-teal-300:hover{--tw-border-opacity:1;border-color:rgb(94 234 212/var(--tw-border-opacity,1))}.hover\:border-teal-400:hover{--tw-border-opacity:1;border-color:rgb(45 212 191/var(--tw-border-opacity,1))}.hover\:bg-amber-100\/70:hover{background-color:hsla(48,96%,89%,.7)}.hover\:bg-amber-50\/60:hover{background-color:rgba(255,251,235,.6)}.hover\:bg-indigo-50:hover{--tw-bg-opacity:1;background-color:rgb(238 242 255/var(--tw-bg-opacity,1))}.hover\:bg-indigo-50\/60:hover{background-color:rgba(238,242,255,.6)}.hover\:bg-sky-50\/60:hover{background-color:rgba(240,249,255,.6)}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:bg-teal-100\/70:hover{background-color:rgba(204,251,241,.7)}.hover\:bg-teal-400:hover{--tw-bg-opacity:1;background-color:rgb(45 212 191/var(--tw-bg-opacity,1))}.hover\:bg-teal-50:hover{--tw-bg-opacity:1;background-color:rgb(240 253 250/var(--tw-bg-opacity,1))}.hover\:bg-teal-50\/40:hover{background-color:rgba(240,253,250,.4)}.hover\:bg-teal-50\/60:hover{background-color:rgba(240,253,250,.6)}.hover\:bg-teal-800:hover{--tw-bg-opacity:1;background-color:rgb(17 94 89/var(--tw-bg-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-rose-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(244 63 94/var(--tw-ring-opacity,1))}.focus\:ring-teal-600:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(13 148 136/var(--tw-ring-opacity,1))}.group:hover .group-hover\:bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6/var(--tw-bg-opacity,1))}.group:hover .group-hover\:bg-indigo-700{--tw-bg-opacity:1;background-color:rgb(67 56 202/var(--tw-bg-opacity,1))}.group:hover .group-hover\:bg-sky-700{--tw-bg-opacity:1;background-color:rgb(3 105 161/var(--tw-bg-opacity,1))}.group:hover .group-hover\:bg-teal-700{--tw-bg-opacity:1;background-color:rgb(15 118 110/var(--tw-bg-opacity,1))}.group:hover .group-hover\:text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:640px){.sm\:col-span-2{grid-column:span 2/span 2}.sm\:col-span-3{grid-column:span 3/span 3}.sm\:col-span-5{grid-column:span 5/span 5}.sm\:grid{display:grid}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:bottom-6{bottom:1.5rem}.md\:grid{display:grid}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:pb-10{padding-bottom:2.5rem}}@media (min-width:1024px){.lg\:col-span-6{grid-column:span 6/span 6}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:text-sm{font-size:.875rem;line-height:1.25rem}}</style>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+    }
+    .grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tab-active {
+      color: #0f766e;
+      background-color: #f0fdfa;
+      border-color: #0f766e;
+    }
+    .nav-mobile-active {
+      color: #0f766e;
+    }
+    input[type="range"] {
+      accent-color: #0f766e;
+    }
+    .accordion-content {
+      transition: max-height 0.25s ease, opacity 0.25s ease;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24 md:pb-10">
+  <!-- App Shell -->
+  <div class="max-w-5xl mx-auto px-3 sm:px-6 pt-4">
+    <!-- Top Desktop / Tablet Header -->
+    <header class="bg-white rounded-2xl shadow-sm border border-slate-200 px-4 py-3.5 mb-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-teal-700 text-white flex items-center justify-center font-bold shadow-sm">
+          <i data-lucide="shield-check" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-tight">MedShare</h1>
+          <p class="text-xs text-slate-500">Transparansi Selisih Biaya</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> BPJS Aktif (contoh)
+        </span>
+        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-sky-50 text-sky-700 border border-sky-200">
+          <span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span> Polis Aktif (contoh)
+        </span>
+        <button id="btn-notif" type="button" aria-label="Notifikasi Regulasi" class="relative p-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-600 transition">
+          <i data-lucide="bell" class="w-4 h-4"></i>
+          <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-amber-500"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Desktop Navigation Tabs -->
+    <nav class="hidden md:grid grid-cols-4 gap-2 mb-5" aria-label="Navigasi Utama">
+      <button type="button" data-screen="screen-1" class="desktop-tab tab-active flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl border font-semibold text-xs lg:text-sm transition bg-white">
+        <i data-lucide="layout-dashboard" class="w-4 h-4 shrink-0"></i> 1. Beranda &amp; Polis
+      </button>
+      <button type="button" data-screen="screen-2" class="desktop-tab flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 font-semibold text-xs lg:text-sm transition bg-white">
+        <i data-lucide="calculator" class="w-4 h-4 shrink-0"></i> 2. Simulasi COB
+      </button>
+      <button type="button" data-screen="screen-4" class="desktop-tab flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 font-semibold text-xs lg:text-sm transition bg-white">
+        <i data-lucide="file-check-2" class="w-4 h-4 shrink-0"></i> 3. Rincian Klaim
+      </button>
+      <button type="button" data-screen="screen-5" class="desktop-tab flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 font-semibold text-xs lg:text-sm transition bg-white">
+        <i data-lucide="help-circle" class="w-4 h-4 shrink-0"></i> 4. Kuis Edukasi
+      </button>
+    </nav>
+
+    <!-- LAYAR 1: BERANDA & RINGKASAN POLIS -->
+    <section id="screen-1" class="screen-panel space-y-4">
+      <!-- Summary Card -->
+      <div class="bg-gradient-to-br from-teal-800 via-teal-700 to-emerald-700 text-white rounded-2xl p-5 shadow-md">
+        <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+          <div>
+            <p class="text-teal-100 text-xs uppercase tracking-wider font-semibold">Ringkasan Pertanggungan</p>
+            <h2 class="text-xl font-bold mt-0.5">Polis Kesehatan Pendamping JKN</h2>
+          </div>
+          <div class="flex items-center gap-2 bg-white/15 backdrop-blur-sm px-3 py-1.5 rounded-xl border border-white/20">
+            <span class="text-xs text-teal-50">Skema Aktif:</span>
+            <button id="btn-toggle-plan" type="button" class="text-xs font-bold bg-white text-teal-800 px-2.5 py-1 rounded-lg hover:bg-teal-50 transition">
+              KMK 1117/2025 (KAPJ)
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-white/10 rounded-xl p-4 border border-white/15 mb-4">
+          <div class="flex items-center justify-between text-sm mb-1.5">
+            <span class="text-teal-50">Sisa Plafon Tahunan Polis Tambahan</span>
+            <span class="font-bold">Rp85.000.000 / Rp100.000.000</span>
+          </div>
+          <div class="w-full h-2.5 bg-teal-950/40 rounded-full overflow-hidden">
+            <div class="h-full bg-emerald-300 rounded-full" style="width: 85%;"></div>
+          </div>
+          <p id="plan-desc" class="text-xs text-teal-100 mt-2">
+            Skema KMK 1117/2025 aktif: BPJS Kesehatan menanggung 75% tarif JKN dan asuransi tambahan menutup selisih hingga 175% tarif JKN (maks. tagihan RS 250%).
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs text-teal-100 flex items-center gap-1.5">
+            <i data-lucide="info" class="w-3.5 h-3.5"></i> Sesuai KMK 1117/2025 &amp; PMK 3/2023
+          </span>
+          <button id="btn-open-exclusions" type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold bg-white text-teal-800 px-3 py-2 rounded-xl hover:bg-teal-50 transition shadow-sm">
+            <i data-lucide="file-text" class="w-3.5 h-3.5"></i> Lihat Ringkasan Pengecualian Polis
+          </button>
+        </div>
+      </div>
+
+      <!-- Hak Naik Kelas & Batas Selisih Biaya -->
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
+            <i data-lucide="layers" class="w-4 h-4 text-teal-700"></i> Ketentuan Naik Kelas &amp; Selisih Biaya
+          </h3>
+          <span class="text-xs text-slate-500">Acuan Regulasi Aktif</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-semibold text-slate-700">Peserta Kelas 1 &amp; 2</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-600 text-white">Boleh Naik Kelas</span>
+            </div>
+            <p class="text-xs text-slate-600 mt-1">Dapat meningkatkan kelas perawatan (mis. ke VIP) melalui mekanisme selisih biaya.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50/70 border border-rose-200">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-semibold text-slate-700">Peserta Kelas 3 &amp; PBI</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-600 text-white">Dikecualikan</span>
+            </div>
+            <p class="text-xs text-slate-600 mt-1">Sesuai PMK 3/2023 Pasal 48, peserta Kelas 3 dan PBI tidak dapat naik kelas perawatan.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-teal-50/70 border border-teal-200">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-semibold text-slate-700">Plafon KMK 1117/2025</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-teal-700 text-white">Maks. 250%</span>
+            </div>
+            <p class="text-xs text-slate-600 mt-1">RS maks. menagih 250% tarif JKN (75% BPJS + maks. 175% asuransi tambahan).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Actions -->
+      <div class="grid grid-cols-2 gap-3">
+        <button id="qa-simulasi" type="button" class="bg-white hover:bg-teal-50/60 border border-slate-200 hover:border-teal-300 rounded-2xl p-4 text-left transition shadow-sm group">
+          <div class="w-9 h-9 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center mb-2.5 group-hover:bg-teal-700 group-hover:text-white transition">
+            <i data-lucide="calculator" class="w-5 h-5"></i>
+          </div>
+          <p class="font-bold text-sm text-slate-900">Simulasi Klaim COB</p>
+          <p class="text-xs text-slate-500 mt-0.5">Hitung porsi BPJS, asuransi tambahan, &amp; selisih</p>
+        </button>
+
+        <button id="qa-compare" type="button" class="bg-white hover:bg-indigo-50/60 border border-slate-200 hover:border-indigo-300 rounded-2xl p-4 text-left transition shadow-sm group">
+          <div class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center mb-2.5 group-hover:bg-indigo-700 group-hover:text-white transition">
+            <i data-lucide="scale" class="w-5 h-5"></i>
+          </div>
+          <p class="font-bold text-sm text-slate-900">Bandingkan Regulasi</p>
+          <p class="text-xs text-slate-500 mt-0.5">KMK 1117/2025 vs Permenkes 3/2023</p>
+        </button>
+
+        <button id="qa-kamus" type="button" class="col-span-2 bg-white hover:bg-amber-50/60 border border-slate-200 hover:border-amber-300 rounded-2xl p-4 text-left transition shadow-sm group">
+          <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-2.5 group-hover:bg-amber-600 group-hover:text-white transition">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+          </div>
+          <p class="font-bold text-sm text-slate-900">Kamus Istilah &amp; FAQ</p>
+          <p class="text-xs text-slate-500 mt-0.5">Pahami COB, KAPJ, INA-CBG, &amp; DPM</p>
+        </button>
+      </div>
+
+      <!-- Quiz Promo Card -->
+      <div class="bg-gradient-to-r from-indigo-700 to-teal-700 text-white rounded-2xl p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-white/15 flex items-center justify-center shrink-0">
+            <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="text-sm font-bold">Uji Pemahaman: Kuis Interaktif</p>
+            <p class="text-xs text-indigo-100">6 soal studi kasus seputar regulasi dan hitungan selisih biaya.</p>
+          </div>
+        </div>
+        <button id="qa-kuis" type="button" class="text-xs font-bold bg-white text-indigo-800 px-3.5 py-2 rounded-xl hover:bg-indigo-50 transition shadow-sm">
+          Mulai Kuis
+        </button>
+      </div>
+    </section>
+
+    <!-- LAYAR 2: SIMULASI & KALKULATOR KLAIM COB -->
+    <section id="screen-2" class="screen-panel hidden space-y-4">
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-slate-900">Simulasi Pembagian Biaya COB &amp; Selisih Biaya</h2>
+            <p class="text-xs text-slate-500">Ubah parameter di bawah untuk melihat pembagian klaim secara real-time</p>
+          </div>
+          <button id="btn-reset-sim" type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 transition">
+            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Atur Ulang
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <!-- Input Controls -->
+          <div class="lg:col-span-6 space-y-4">
+            <!-- Segmented Control -->
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">Jenis Layanan</label>
+              <div class="grid grid-cols-2 p-1 bg-slate-100 rounded-xl">
+                <button id="btn-svc-ri" type="button" class="svc-btn py-2 text-xs font-bold rounded-lg bg-white text-teal-700 shadow-sm transition">
+                  Rawat Inap (Naik Kelas)
+                </button>
+                <button id="btn-svc-rj" type="button" class="svc-btn py-2 text-xs font-semibold rounded-lg text-slate-600 transition">
+                  Rawat Jalan Eksekutif
+                </button>
+              </div>
+            </div>
+
+            <!-- Pemilihan Kenaikan Kelas Rawat (menggantikan Skenario Koordinasi) -->
+            <div id="pmk3-tier-wrap">
+              <label for="sim-pmk3-tier" class="block text-xs font-semibold text-slate-700 mb-1.5">Pemilihan Kenaikan Kelas Rawat</label>
+              <select id="sim-pmk3-tier" class="w-full px-3 py-2.5 text-xs sm:text-sm rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-teal-600">
+                <option value="2_to_1">Kelas 2 naik Kelas 1</option>
+                <option value="1_to_vip" selected>Kelas 1 naik VIP/VVIP</option>
+                <option value="2_to_vip">Kelas 2 naik VIP/VVIP</option>
+              </select>
+              <p class="text-[11px] text-slate-500 mt-1">
+                Peserta Kelas 3 &amp; PBI tidak dapat naik kelas.</p>
+            </div>
+
+            <!-- Contoh Kasus Resmi KMK 1117/2025 -->
+            <div id="kmk-examples-wrap" class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200 space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-amber-900">Contoh Kasus Resmi KMK 1117/2025</span>
+                <span class="text-[11px] font-semibold text-amber-700">Klik untuk muat angka</span>
+              </div>
+              <div id="kmk-case-buttons" class="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
+                <button type="button" data-case="kasus1" class="kmk-case-btn text-left px-2.5 py-2 rounded-lg border border-amber-300 bg-white hover:bg-amber-100/70 text-[11px] font-semibold text-slate-800 transition">Kasus I: PTCA Jantung</button>
+                <button type="button" data-case="kasus2" class="kmk-case-btn text-left px-2.5 py-2 rounded-lg border border-amber-300 bg-white hover:bg-amber-100/70 text-[11px] font-semibold text-slate-800 transition">Kasus II: Streptokinase</button>
+                <button type="button" data-case="kasus3" class="kmk-case-btn text-left px-2.5 py-2 rounded-lg border border-amber-300 bg-white hover:bg-amber-100/70 text-[11px] font-semibold text-slate-800 transition">Kasus III: Alteplase</button>
+                <button type="button" data-case="kasus4" class="kmk-case-btn text-left px-2.5 py-2 rounded-lg border border-amber-300 bg-white hover:bg-amber-100/70 text-[11px] font-semibold text-slate-800 transition">Kasus IV: Top Up EVAR</button>
+                <button type="button" data-case="kasus5" class="kmk-case-btn text-left px-2.5 py-2 rounded-lg border border-amber-300 bg-white hover:bg-amber-100/70 text-[11px] font-semibold text-slate-800 transition">Kasus V: Knee Implant</button>
+                <button type="button" data-case="kasus6" class="kmk-case-btn text-left px-2.5 py-2 rounded-lg border border-amber-300 bg-white hover:bg-amber-100/70 text-[11px] font-semibold text-slate-800 transition">Kasus VI: Paru + EGFR</button>
+              </div>
+              <p id="kmk-case-note" class="text-[11px] text-amber-900 bg-white/80 px-2.5 py-1.5 rounded-lg border border-amber-200">
+                Pilih salah satu contoh kasus di atas untuk melihat pembagian biaya riil sesuai Lampiran III KMK 1117/2025.
+              </p>
+            </div>
+
+            <!-- Info Khusus Rawat Jalan Eksekutif (PMK 3/2023 Pasal 48) -->
+            <div id="rj-info-wrap" class="hidden p-3.5 rounded-xl bg-teal-50/70 border border-teal-200 space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-teal-900">Ketentuan Rawat Jalan Eksekutif (PMK 3/2023 Pasal 48)</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-teal-700 text-white">Maks. Rp400.000</span>
+              </div>
+              <p class="text-[11px] text-teal-900 leading-relaxed">
+                BPJS Kesehatan menanggung tarif paket INA-CBG rawat jalan sesuai hak peserta. Rumah sakit <strong>tidak boleh memungut selisih biaya melebihi Rp400.000,00 per episode</strong>. Total tagihan sah maksimal adalah Tarif INA-CBG + Rp400.000,00 (tidak berlaku untuk PBI &amp; Kelas 3).
+              </p>
+            </div>
+
+            <!-- Total Tagihan RS -->
+            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="sim-total-range" class="text-xs font-semibold text-slate-700">Total Tagihan Rumah Sakit</label>
+                <span id="sim-total-label" class="text-sm font-bold text-slate-900">Rp15.000.000</span>
+              </div>
+              <input id="sim-total-range" type="range" min="1000000" max="400000000" step="1" value="15000000" class="w-full" />
+              <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                <span id="sim-total-min-label">Rp1 jt</span>
+                <span id="sim-total-mid-label">Rp200 jt</span>
+                <span id="sim-total-max-label">Rp400 jt</span>
+              </div>
+            </div>
+
+            <div id="rj-violation" role="alert" class="hidden p-4 rounded-xl bg-rose-50 border-2 border-rose-600 text-rose-900">
+              <p class="flex items-center gap-2 text-sm font-bold"><i data-lucide="octagon-alert" class="w-5 h-5 shrink-0 text-rose-600"></i> Pelanggaran Permenkes 3/2023 Pasal 48</p>
+              <p class="text-xs mt-1.5 leading-relaxed">Rumah sakit <strong>tidak boleh memungut selisih biaya di atas Rp400.000,00 per episode</strong> rawat jalan eksekutif.</p>
+              <dl class="text-xs mt-2 space-y-1">
+                <div class="flex justify-between gap-3"><dt>Total tagihan RS</dt><dd id="rj-v-total" class="font-semibold"></dd></div>
+                <div class="flex justify-between gap-3"><dt>Batas tagihan sah (JKN + Rp400.000)</dt><dd id="rj-v-max" class="font-semibold"></dd></div>
+                <div class="flex justify-between gap-3 pt-1 border-t border-rose-200 font-bold"><dt>Kelebihan yang tidak boleh dipungut</dt><dd id="rj-v-excess"></dd></div>
+              </dl>
+            </div>
+
+            <!-- Tarif JKN / INA-CBG Hak Kelas (Rumus Tunggal KMK 1117/2025) -->
+            <div id="kmk-inacbg-wrap" class="p-3.5 rounded-xl bg-teal-50/70 border border-teal-200">
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="sim-inacbg-range" class="text-xs font-semibold text-teal-900">Tarif Dasar JKN / INA-CBG (KMK 1117/2025)</label>
+                <span id="sim-inacbg-label" class="text-sm font-bold text-teal-800">Rp10.000.000</span>
+              </div>
+              <input id="sim-inacbg-range" type="range" min="2000000" max="160000000" step="1" value="10000000" class="w-full" />
+              <div class="flex flex-wrap justify-between gap-1 text-[11px] text-teal-800 mt-1.5">
+                <span>BPJS 75%: <strong id="kmk-bpjs-cap">Rp7.500.000</strong></span>
+                <span>Maks. RS 250%: <strong id="kmk-rs-cap">Rp25.000.000</strong></span>
+              </div>
+            </div>
+
+            <div id="k2-wrap" class="p-3.5 rounded-xl bg-teal-50/70 border border-teal-200">
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="sim-k2-range" class="text-xs font-semibold text-teal-900">Tarif INA-CBG Kelas 2 (ilustrasi)</label>
+                <span id="sim-k2-label" class="text-sm font-bold text-teal-800"></span>
+              </div>
+              <input id="sim-k2-range" type="range" min="1000000" max="160000000" step="100000" value="8000000" class="w-full" />
+            </div>
+
+            <!-- Nilai Jaminan Penjamin Pertama -->
+            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="sim-p1-range" id="sim-p1-title" class="text-xs font-semibold text-slate-700">Jaminan Penjamin Pertama (BPJS / INA-CBG)</label>
+                <span id="sim-p1-label" class="text-sm font-bold text-teal-700">Rp9.000.000</span>
+              </div>
+              <input id="sim-p1-range" type="range" min="0" max="400000000" step="1" value="9000000" class="w-full" />
+              <p class="text-[11px] text-slate-500 mt-1">Otomatis dibatasi maksimal 100% dari total tagihan RS.</p>
+            </div>
+
+            <!-- Info Ketentuan Selisih Biaya -->
+            <div class="p-3.5 rounded-xl bg-sky-50 border border-sky-200 text-xs text-sky-900 space-y-1">
+              <p class="font-bold">Acuan Perhitungan Selisih Biaya:</p>
+              <p>&bull; <strong>KMK 1117/2025:</strong> RS menagih maks. 250% tarif JKN (75% BPJS + maks. 175% asuransi tambahan).</p>
+              <p>&bull; <strong>PMK 3/2023 Pasal 48:</strong> RJ Eksekutif maks. <strong>Rp400.000</strong>.</p>
+            </div>
+          </div>
+
+          <!-- Output Card -->
+          <div class="lg:col-span-6 flex flex-col justify-between bg-slate-900 text-white rounded-2xl p-5">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Hasil Pembagian Tagihan</span>
+                <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-semibold" id="out-total-badge">Total = 100% Tagihan</span>
+              </div>
+
+              <!-- Stacked Bar -->
+              <div class="w-full h-5 rounded-full overflow-hidden flex bg-slate-800 mb-3">
+                <div id="bar-p1" class="bg-teal-400 h-full transition-all duration-300" style="width: 60%;"></div>
+                <div id="bar-p2" class="bg-sky-400 h-full transition-all duration-300" style="width: 38%;"></div>
+                <div id="bar-oop" class="bg-amber-400 h-full transition-all duration-300" style="width: 2%;"></div>
+              </div>
+
+              <div class="flex flex-wrap gap-3 text-[11px] text-slate-300 mb-5">
+                <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-teal-400"></span> Penjamin 1</span>
+                <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-sky-400"></span> Penjamin 2</span>
+                <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-amber-400"></span> Porsi Peserta</span>
+              </div>
+
+              <!-- 3 Highlight Cards -->
+              <div class="space-y-2.5">
+                <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between">
+                  <div>
+                    <p id="out-p1-name" class="text-xs text-slate-300">Penjamin Pertama (BPJS Kesehatan)</p>
+                    <p class="text-[11px] text-slate-400">Membayar paket tarif dasar terlebih dahulu</p>
+                  </div>
+                  <span id="out-p1-val" class="text-base font-bold text-teal-300">Rp9.000.000</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between">
+                  <div>
+                    <p id="out-p2-name" class="text-xs text-slate-300">Penjamin Kedua (Asuransi Komersial)</p>
+                    <p id="out-p2-note" class="text-[11px] text-slate-400">Menutup selisih biaya di luar paket dasar</p>
+                  </div>
+                  <span id="out-p2-val" class="text-base font-bold text-sky-300">Rp5.700.000</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-amber-500/10 border border-amber-400/30 flex items-center justify-between">
+                  <div>
+                    <p class="text-xs text-amber-200 font-semibold">Tanggungan Pribadi Peserta</p>
+                    <p id="out-oop-note" class="text-[11px] text-amber-100/80">5% dari selisih Rp6.000.000</p>
+                  </div>
+                  <span id="out-oop-val" class="text-base font-bold text-amber-300">Rp300.000</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 p-3 rounded-xl bg-slate-800/80 border border-slate-700 text-xs text-slate-300 flex items-start gap-2">
+              <i data-lucide="shield-alert" class="w-4 h-4 text-teal-400 shrink-0 mt-0.5"></i>
+              <span id="out-reg-banner">KMK 1117/2025: RS maks. menagih 250% tarif JKN; BPJS menanggung 75% tarif JKN dan asuransi tambahan menutup selisih hingga 175% tarif JKN (total tetap &le; 100% tagihan).</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYAR 4: TRANSPARANSI RINCIAN KLAIM & RIWAYAT -->
+    <section id="screen-4" class="screen-panel hidden space-y-4">
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-slate-900">Status &amp; Rincian Klaim (Claim Tracker)</h2>
+            <p class="text-xs text-slate-500">Data contoh untuk simulasi, bukan klaim sebenarnya</p>
+          </div>
+          <div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl">
+            <button type="button" data-filter="all" class="claim-filter px-3 py-1 text-xs font-bold rounded-lg bg-white text-teal-700 shadow-sm">Semua</button>
+            <button type="button" data-filter="process" class="claim-filter px-3 py-1 text-xs font-semibold rounded-lg text-slate-600">Diproses</button>
+            <button type="button" data-filter="done" class="claim-filter px-3 py-1 text-xs font-semibold rounded-lg text-slate-600">Selesai</button>
+          </div>
+        </div>
+
+        <!-- Claim Cards List -->
+        <div id="claims-container" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- LAYAR 5: MATERI & KUIS EDUKASI COB, KMK 1117/2025 & PMK 3/2023 -->
+    <section id="screen-5" class="screen-panel hidden space-y-4">
+      <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
+              <i data-lucide="graduation-cap" class="w-5 h-5 text-teal-700"></i> Materi &amp; Kuis Edukasi COB
+            </h2>
+            <p class="text-xs text-slate-500">Pelajari ringkasan regulasi terlebih dahulu sebelum mengerjakan 6 soal kuis</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="btn-back-to-materi" type="button" class="hidden inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 transition">
+              <i data-lucide="book-open" class="w-3.5 h-3.5"></i> Baca Materi
+            </button>
+            <button id="btn-restart-quiz" type="button" class="hidden inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 transition">
+              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Ulangi Kuis
+            </button>
+          </div>
+        </div>
+
+        <!-- Sub-view 1: Materi Ringkas Sebelum Kuis -->
+        <div id="quiz-intro-materi" class="space-y-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div class="p-4 rounded-2xl bg-teal-50/70 border border-teal-200">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-teal-700 text-white mb-2">1. Konsep COB &amp; KAPJ</span>
+              <h3 class="text-sm font-bold text-slate-900 mb-1">Anti-Double Claim (Maks. 100% Tagihan)</h3>
+              <p class="text-xs text-slate-700 leading-relaxed">Koordinasi manfaat (KAPJ) mengatur pembagian pembayaran antara BPJS Kesehatan dan Asuransi Kesehatan Tambahan saat peserta naik kelas perawatan. Total santunan tidak boleh melebihi 100% biaya medis aktual.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-sky-50/70 border border-sky-200">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-sky-700 text-white mb-2">2. Syarat Prosedur KAPJ</span>
+              <h3 class="text-sm font-bold text-slate-900 mb-1">Rujukan Berjenjang &amp; Gawat Darurat</h3>
+              <ul class="text-xs text-slate-700 space-y-1 list-disc pl-4">
+                <li>Peserta JKN wajib mengikuti alur rujukan dari <strong>FKTP</strong> (Puskesmas/Klinik), kecuali kondisi gawat darurat (IGD).</li>
+                <li>Peserta harus berstatus aktif non-PBI agar bisa memanfaatkan kenaikan kelas perawatan.</li>
+                <li>RS &amp; asuransi wajib menjelaskan ketentuan selisih biaya sebelum layanan diberikan.</li>
+              </ul>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-indigo-50/70 border border-indigo-200">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-indigo-700 text-white mb-2">3. KMK No. 1117 Tahun 2025</span>
+              <h3 class="text-sm font-bold text-slate-900 mb-1">Skema Selisih Biaya (75% / 175% / 250%)</h3>
+              <p class="text-xs text-slate-700 leading-relaxed">Untuk koordinasi naik kelas rawat: RS menagih maks. <strong>250%</strong> tarif JKN (termasuk <em>top up</em>/non-paket sesuai contoh kasus KMK 1117/2025), BPJS membayar <strong>75%</strong> tarif JKN, dan asuransi tambahan menutup selisih maks. <strong>175%</strong> tarif JKN.</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-700 text-white mb-2">4. Permenkes No. 3 Tahun 2023</span>
+              <h3 class="text-sm font-bold text-slate-900 mb-1">Aturan Naik Kelas Pasal 48</h3>
+              <ul class="text-xs text-slate-700 space-y-1 list-disc pl-4">
+                <li><strong>Rawat Jalan Eksekutif:</strong> Paling banyak <strong>Rp400.000,00</strong>.</li>
+                <li><strong>Kelas 2 &rarr; Kelas 1:</strong> Selisih tarif INA-CBG Kelas 1 dan Kelas 2.</li>
+                <li><strong>Kelas 1 &rarr; di atas Kelas 1 (VIP):</strong> Maks. <strong>75%</strong> tarif INA-CBG Kelas 1.</li>
+                <li><strong>Kelas 2 &rarr; di atas Kelas 1 (VIP):</strong> Selisih INA-CBG Kelas 1 &amp; 2 ditambah maks. <strong>75%</strong> tarif INA-CBG Kelas 1. (Kelas 3 &amp; PBI dilarang naik kelas).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-900 text-white flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p class="text-sm font-bold">Siap Menguji Pemahamanmu?</p>
+              <p class="text-xs text-slate-300">Kuis terdiri dari 6 soal pilihan ganda berbasis regulasi dan studi kasus resmi KMK 1117/2025 &amp; PMK 3/2023.</p>
+            </div>
+            <button id="btn-start-quiz" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 text-xs font-bold transition shadow-sm">
+              Mulai Kuis Sekarang <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Sub-view 2: Quiz Active Area -->
+        <div id="quiz-active-area" class="hidden">
+        <!-- Quiz Progress -->
+        <div id="quiz-progress-wrap" class="mb-4">
+          <div class="flex items-center justify-between text-xs font-semibold text-slate-600 mb-1.5">
+            <span id="quiz-counter">Soal 1 dari 6</span>
+            <span id="quiz-score-badge" class="px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200">Skor: 0</span>
+          </div>
+          <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+            <div id="quiz-progress-bar" class="h-full bg-teal-600 rounded-full transition-all duration-300" style="width: 16.6%;"></div>
+          </div>
+        </div>
+
+        <!-- Quiz Active Question Container -->
+        <div id="quiz-card" class="space-y-4">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+            <span id="quiz-topic" class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 mb-2">Topik</span>
+            <h3 id="quiz-question" class="text-sm sm:text-base font-bold text-slate-900 leading-snug">Pertanyaan</h3>
+          </div>
+
+          <div id="quiz-options" class="space-y-2.5"></div>
+
+          <div id="quiz-feedback" class="hidden p-4 rounded-2xl border text-xs leading-relaxed"></div>
+
+          <div class="flex justify-end">
+            <button id="btn-next-quiz" type="button" class="hidden inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold transition shadow-sm">
+              Soal Berikutnya <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Result Summary -->
+        <div id="quiz-result" class="hidden text-center py-4 space-y-4">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center">
+            <i data-lucide="award" class="w-8 h-8"></i>
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Hasil Evaluasi Kuis</p>
+            <h3 id="quiz-final-score" class="text-2xl font-bold text-slate-900 mt-1">0 / 6 Benar</h3>
+            <p id="quiz-final-msg" class="text-xs text-slate-600 mt-1 max-w-md mx-auto">Pesan evaluasi</p>
+          </div>
+          <div id="quiz-review-list" class="text-left space-y-2 max-w-xl mx-auto"></div>
+          <button id="btn-retry-quiz" type="button" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-bold transition shadow-sm">
+            <i data-lucide="rotate-ccw" class="w-4 h-4"></i> Coba Kuis Lagi
+          </button>
+        </div>
+        </div>
+      </div>
+    </section>
+    <footer class="mt-4 p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-[11px] leading-relaxed text-amber-900">
+      <strong>Prototipe simulasi.</strong> MedShare bukan layanan resmi BPJS Kesehatan, Kementerian Kesehatan, atau perusahaan asuransi. Semua nama, nomor, klaim, dan saldo adalah contoh. Hasil hitungan bukan keputusan penjaminan, jadi pastikan ke rumah sakit dan penjamin Anda.
+    </footer>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 bg-white border-t border-slate-200 px-1 py-1.5 grid grid-cols-4 z-30" aria-label="Navigasi Bawah">
+    <button type="button" data-screen="screen-1" class="mobile-tab nav-mobile-active flex flex-col items-center py-1 text-[10px] font-semibold">
+      <i data-lucide="layout-dashboard" class="w-5 h-5 mb-0.5"></i> Beranda
+    </button>
+    <button type="button" data-screen="screen-2" class="mobile-tab flex flex-col items-center py-1 text-[10px] font-medium text-slate-500">
+      <i data-lucide="calculator" class="w-5 h-5 mb-0.5"></i> Simulasi
+    </button>
+    <button type="button" data-screen="screen-4" class="mobile-tab flex flex-col items-center py-1 text-[10px] font-medium text-slate-500">
+      <i data-lucide="file-check-2" class="w-5 h-5 mb-0.5"></i> Klaim
+    </button>
+    <button type="button" data-screen="screen-5" class="mobile-tab flex flex-col items-center py-1 text-[10px] font-medium text-slate-500">
+      <i data-lucide="help-circle" class="w-5 h-5 mb-0.5"></i> Kuis
+    </button>
+  </nav>
+
+  <!-- Modal Reusable -->
+  <div id="app-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-5 shadow-xl border border-slate-200 max-h-[85vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-3">
+        <h3 id="modal-title" class="text-base font-bold text-slate-900">Judul Modal</h3>
+        <button id="btn-close-modal" type="button" aria-label="Tutup" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="modal-body" class="text-sm text-slate-700 space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="app-toast" class="hidden fixed bottom-20 md:bottom-6 right-4 z-50 bg-slate-900 text-white text-xs font-medium px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toast-msg">Berhasil</span>
+  </div>
+
+  <script>
+    // State
+    const appState = {
+      activeScreen: 'screen-1',
+      planIsKmk: true,
+      serviceType: 'RI', // RI | RJ
+      scenario: 'naik_kelas',
+      inacbgTariff: 10000000,
+      pmk3Tier: '1_to_vip',
+      pmk3K1: 10000000,
+      pmk3K2: 8000000,
+      totalBill: 15000000,
+      p1Coverage: 7500000,
+      claimFilter: 'all',
+      basis: 'pmk',
+      kmkCaseLocked: false
+    };
+
+    const scenarioPresets = {
+      naik_kelas: { total: 15000000, p1: 7500000, inacbg: 10000000, p1Label: 'Jaminan Penjamin Pertama (75% Tarif JKN KMK 1117/2025)', p1Short: 'BPJS Kesehatan' }
+    };
+
+    const kmkCasePresets = {
+      kasus1: {
+        title: 'Contoh Kasus I (RS Pemerintah Reg. 1)',
+        desc: 'Penyakit jantung + diabetes mellitus, tindakan PTCA. Tarif JKN Rp49.957.000 (Maks. RS 250% = Rp124.892.500, BPJS 75% = Rp37.467.750, AKT maks. 175% = Rp87.424.750).',
+        inacbg: 49957000,
+        total: 124892500
+      },
+      kasus2: {
+        title: 'Contoh Kasus II (RS Swasta Reg. 1)',
+        desc: 'Infark myocard acute + trombolitik injection. Tarif dasar Rp6.013.500 + top up streptokinase Rp4.850.700 = Rp10.864.200 (Maks. RS Rp27.160.500, BPJS Rp8.148.150, AKT maks. Rp19.012.350).',
+        inacbg: 10864200,
+        total: 27160500
+      },
+      kasus3: {
+        title: 'Contoh Kasus III (RS Pemerintah Reg. 1)',
+        desc: 'Cerebral infarction + trombolitic injection. Tarif dasar Rp9.737.100 + non-paket Alteplase Rp4.500.545 = Rp14.237.645 (Maks. RS Rp35.594.112, BPJS Rp10.678.233, AKT maks. Rp24.915.879).',
+        inacbg: 14237645,
+        total: 35594112
+      },
+      kasus4: {
+        title: 'Contoh Kasus IV (RS Swasta Reg. 1)',
+        desc: 'Abdominal aortic aneurysm. Tarif dasar Rp37.246.500 + top up EVAR Rp119.325.000 = Rp156.571.500 (Maks. RS Rp391.428.750, BPJS Rp117.428.625, AKT maks. Rp274.000.125).',
+        inacbg: 156571500,
+        total: 391428750
+      },
+      kasus5: {
+        title: 'Contoh Kasus V (RS Pemerintah Reg. 1)',
+        desc: 'Osteoarthritis primer satu lutut. Tarif dasar Rp42.178.700 + top up knee implant Rp13.780.200 = Rp55.958.900 (Maks. RS Rp139.897.250, BPJS Rp41.969.175, AKT maks. Rp97.928.075).',
+        inacbg: 55958900,
+        total: 139897250
+      },
+      kasus6: {
+        title: 'Contoh Kasus VI (RS Pemerintah Reg. 1)',
+        desc: 'Kanker paru. Tarif dasar Rp8.574.400 + non-paket EGFR Rp1.620.000 = Rp10.194.400 (Maks. RS Rp25.486.000, BPJS Rp7.645.800, AKT maks. Rp17.840.200).',
+        inacbg: 10194400,
+        total: 25486000
+      }
+    };
+
+    const claimsData = [
+      {
+        id: 'CLM-2026-104',
+        status: 'process',
+        statusLabel: 'Telaah Utilisasi & DPM',
+        hospital: 'RS Contoh A',
+        date: '10 Desember 2026',
+        total: 15000000,
+        steps: [
+          { label: 'Berkas Diterima dari RS', done: true },
+          { label: 'Verifikasi Penjamin Pertama (BPJS)', done: true },
+          { label: 'Verifikasi Kelayakan & Selisih Tarif RS', active: true, info: 'Memastikan penagihan selisih sesuai batas KMK 1117/2025 & PMK 3/2023.' },
+          { label: 'Pelunasan Penjamin Kedua & Finalisasi', done: false }
+        ],
+        breakdown: [
+          { item: 'Kamar Rawat Inap (Naik VIP 4 Hari)', p1: 2700000, p2: 3300000, oop: 0 },
+          { item: 'Tindakan Medis & Operasi', p1: 3600000, p2: 2500000, oop: 0 },
+          { item: 'Obat-obatan & Alkes', p1: 1200000, p2: 1700000, oop: 0 }
+        ]
+      },
+      {
+        id: 'CLM-2026-089',
+        status: 'done',
+        statusLabel: 'Selesai & Lunas',
+        hospital: 'RS Contoh B',
+        date: '14 Oktober 2026',
+        total: 3500000,
+        steps: [
+          { label: 'Berkas Diterima dari RS', done: true },
+          { label: 'Verifikasi Penjamin Pertama (BPJS)', done: true },
+          { label: 'Telaah Utilisasi & DPM', done: true },
+          { label: 'Pelunasan Penjamin Kedua & Finalisasi', done: true }
+        ],
+        breakdown: [
+          { item: 'Konsultasi Spesialis & Poli Eksekutif', p1: 800000, p2: 700000, oop: 0 },
+          { item: 'Pemeriksaan Penunjang Lab', p1: 1200000, p2: 800000, oop: 0 }
+        ]
+      }
+    ];
+
+    const quizQuestions = [
+      {
+        topic: 'KMK 1117/2025 — Syarat Peserta KAPJ',
+        q: 'Menurut Diktum KETIGA, KEEMPAT, dan KESEMBILAN KMK No. HK.01.07/MENKES/1117/2025, siapa yang dapat memanfaatkan mekanisme selisih biaya oleh asuransi kesehatan tambahan?',
+        options: [
+          'Semua peserta JKN termasuk penerima bantuan iuran pemerintah (PBI) tanpa rujukan',
+          'Peserta JKN non-bantuan iuran yang menginginkan kelas perawatan lebih tinggi dengan rujukan FKTP (kecuali gawat darurat)',
+          'Hanya peserta yang dirawat di Rawat Jalan Eksekutif tanpa memiliki polis tambahan',
+          'Peserta yang langsung datang ke IGD RS tanpa indikasi kegawatdaruratan'
+        ],
+        correct: 1,
+        explanation: 'KMK 1117/2025 Diktum KETIGA, KEEMPAT, dan KESEMBILAN menetapkan mekanisme ini bagi peserta JKN yang menginginkan kelas perawatan lebih tinggi (tidak berlaku bagi peserta penerima bantuan iuran pemerintah), dimulai dari rujukan FKTP kecuali kondisi gawat darurat.'
+      },
+      {
+        topic: 'Contoh Kasus I KMK 1117/2025 — Tindakan PTCA',
+        q: 'Sesuai Contoh Kasus I KMK 1117/2025, peserta naik satu tingkat untuk tindakan jantung PTCA dengan tarif JKN Rp49.957.000. Berapakah tagihan maks. RS (250%), porsi BPJS (75%), dan porsi maks. Asuransi Tambahan (175%)?',
+        options: [
+          'RS maks. Rp124.892.500 | BPJS Rp37.467.750 | Asuransi Tambahan maks. Rp87.424.750',
+          'RS maks. Rp99.914.000 | BPJS Rp49.957.000 | Asuransi Tambahan maks. Rp49.957.000',
+          'RS maks. Rp124.892.500 | BPJS Rp49.957.000 | Asuransi Tambahan maks. Rp74.935.500',
+          'RS maks. Rp87.424.750 | BPJS Rp37.467.750 | Asuransi Tambahan maks. Rp49.957.000'
+        ],
+        correct: 0,
+        explanation: 'Berdasarkan Tabel 1 Simulasi Kasus I KMK 1117/2025: 250% × Rp49.957.000 = Rp124.892.500 (maks. tagihan RS), 75% × Rp49.957.000 = Rp37.467.750 (BPJS Kesehatan), dan selisih maks. 175% = Rp87.424.750 (Asuransi Kesehatan Tambahan).'
+      },
+      {
+        topic: 'Contoh Kasus II KMK 1117/2025 — Tarif JKN + Top Up',
+        q: 'Pada Contoh Kasus II KMK 1117/2025 (infark myocard acute), tarif RS swasta regional 1 sebesar Rp6.013.500 ditambah top up streptokinase Rp4.850.700 (total tarif JKN Rp10.864.200). Bagaimana pembagian biayanya?',
+        options: [
+          'Persentase hanya dihitung dari Rp6.013.500, sedangkan top up dibayar penuh oleh pasien',
+          'Dihitung dari total Rp10.864.200: RS maks. Rp27.160.500, BPJS Rp8.148.150, Asuransi Tambahan maks. Rp19.012.350',
+          'BPJS membayar 100% dari Rp10.864.200 dan asuransi tambahan membayar sisanya tanpa batas',
+          'RS maksimal menagih 175% yaitu Rp19.012.350 dan BPJS membayar Rp8.148.150'
+        ],
+        correct: 1,
+        explanation: 'Sesuai Tabel 2 KMK 1117/2025, total tarif JKN dengan top up (Rp10.864.200) menjadi dasar perhitungan: maks. tagihan RS 250% = Rp27.160.500, BPJS 75% = Rp8.148.150, dan Asuransi Tambahan maks. 175% = Rp19.012.350.'
+      },
+      {
+        topic: 'Contoh Kasus VI KMK 1117/2025 — Tarif Non-Paket',
+        q: 'Pada Contoh Kasus VI KMK 1117/2025 (kanker paru), tarif JKN Rp8.574.400 ditambah pemeriksaan non-paket EGFR Rp1.620.000 sehingga total tarif JKN Rp10.194.400. Berapa penjaminan BPJS Kesehatan dan batas maks. Asuransi Tambahan?',
+        options: [
+          'BPJS Rp7.645.800 (75%) dan Asuransi Tambahan maks. Rp17.840.200 (175%)',
+          'BPJS Rp6.430.800 dan Asuransi Tambahan maks. Rp15.005.200',
+          'BPJS Rp10.194.400 (100%) dan Asuransi Tambahan maks. Rp15.291.600',
+          'BPJS Rp7.645.800 (75%) dan Asuransi Tambahan maks. Rp25.486.000 (250%)'
+        ],
+        correct: 0,
+        explanation: 'Sesuai Tabel 6 Simulasi Kasus VI KMK 1117/2025: dari total tarif JKN Rp10.194.400, tagihan maks. RS (250%) = Rp25.486.000, porsi BPJS (75%) = Rp7.645.800, dan Asuransi Tambahan (maks. 175%) = Rp17.840.200.'
+      },
+      {
+        topic: 'KMK 1117/2025 — Kewajiban Informasi',
+        q: 'Menurut Diktum KESEPULUH KMK 1117/2025, kapan fasilitas pelayanan kesehatan tingkat lanjut dan asuransi kesehatan tambahan wajib menginformasikan ketentuan selisih biaya kepada peserta/keluarga?',
+        options: [
+          'Setelah pasien selesai dirawat dan hendak menyelesaikan administrasi kasir',
+          'Sebelum peserta menerima pelayanan kesehatan',
+          'Hanya apabila peserta meminta rincian tertulis setelah pulang',
+          'Maksimal 14 hari kerja setelah klaim diajukan'
+        ],
+        correct: 1,
+        explanation: 'Diktum KESEPULUH KMK 1117/2025 mewajibkan RS tingkat lanjut dan asuransi kesehatan tambahan menginformasikan ketentuan selisih biaya dalam KAPJ kepada peserta atau keluarganya sebelum peserta menerima pelayanan kesehatan.'
+      },
+      {
+        topic: 'Permenkes 3/2023 Pasal 48 — Naik Kelas & Eksekutif',
+        q: 'Menurut Permenkes Nomor 3 Tahun 2023 Pasal 48, bagaimana ketentuan batas selisih biaya untuk Rawat Jalan Eksekutif dan peserta Kelas 2 yang naik ke kelas di atas Kelas 1 (VIP)?',
+        options: [
+          'Rawat Jalan Eksekutif maks. Rp400.000; Kelas 2 ke VIP adalah selisih INA-CBG Kelas 1 & 2 ditambah maks. 75% tarif INA-CBG Kelas 1',
+          'Rawat Jalan Eksekutif maks. Rp750.000; Kelas 2 ke VIP adalah maksimal 50% tarif INA-CBG Kelas 2',
+          'Semua peserta termasuk Kelas 3 dan PBI bebas naik ke VIP dengan selisih maks. 100%',
+          'Rawat Jalan Eksekutif tidak dibatasi, dan Kelas 2 tidak boleh naik langsung ke VIP'
+        ],
+        correct: 0,
+        explanation: 'Permenkes 3/2023 Pasal 48 menetapkan selisih Rawat Jalan Eksekutif paling banyak Rp400.000,00, dan untuk hak rawat Kelas 2 naik ke atas Kelas 1 (VIP) maksimal sebesar selisih INA-CBG Kelas 1 & 2 ditambah paling banyak 75% tarif INA-CBG Kelas 1 (Kelas 3 & PBI tidak dapat naik kelas).'
+      }
+    ];
+
+    const quizState = {
+      currentIdx: 0,
+      score: 0,
+      answered: false,
+      answers: []
+    };
+
+    function renderQuizQuestion() {
+      const total = quizQuestions.length;
+      const item = quizQuestions[quizState.currentIdx];
+
+      document.getElementById('quiz-card').classList.remove('hidden');
+      document.getElementById('quiz-result').classList.add('hidden');
+      document.getElementById('quiz-progress-wrap').classList.remove('hidden');
+
+      document.getElementById('quiz-counter').textContent = `Soal ${quizState.currentIdx + 1} dari ${total}`;
+      document.getElementById('quiz-score-badge').textContent = `Skor: ${quizState.score}`;
+      document.getElementById('quiz-progress-bar').style.width = (((quizState.currentIdx + 1) / total) * 100).toFixed(1) + '%';
+
+      document.getElementById('quiz-topic').textContent = item.topic;
+      document.getElementById('quiz-question').textContent = item.q;
+
+      const feedback = document.getElementById('quiz-feedback');
+      feedback.classList.add('hidden');
+      feedback.innerHTML = '';
+
+      const nextBtn = document.getElementById('btn-next-quiz');
+      nextBtn.classList.add('hidden');
+      nextBtn.innerHTML = quizState.currentIdx === total - 1
+        ? 'Lihat Hasil Akhir <i data-lucide="award" class="w-4 h-4"></i>'
+        : 'Soal Berikutnya <i data-lucide="arrow-right" class="w-4 h-4"></i>';
+
+      quizState.answered = false;
+
+      const letters = ['A', 'B', 'C', 'D'];
+      document.getElementById('quiz-options').innerHTML = item.options.map((opt, idx) => `
+        <button type="button" data-idx="${idx}" class="quiz-opt-btn w-full text-left p-3.5 rounded-xl border border-slate-200 hover:border-teal-400 hover:bg-teal-50/40 transition flex items-start gap-3 text-xs sm:text-sm">
+          <span class="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center shrink-0">${letters[idx]}</span>
+          <span class="text-slate-800 font-medium">${opt}</span>
+        </button>
+      `).join('');
+
+      lucide.createIcons();
+    }
+
+    function handleQuizAnswer(selectedIdx) {
+      if (quizState.answered) return;
+      quizState.answered = true;
+
+      const item = quizQuestions[quizState.currentIdx];
+      const isCorrect = selectedIdx === item.correct;
+      if (isCorrect) quizState.score += 1;
+
+      quizState.answers.push({
+        q: item.q,
+        topic: item.topic,
+        isCorrect
+      });
+
+      document.getElementById('quiz-score-badge').textContent = `Skor: ${quizState.score}`;
+
+      document.querySelectorAll('.quiz-opt-btn').forEach(btn => {
+        const idx = Number(btn.dataset.idx);
+        btn.disabled = true;
+        btn.classList.remove('hover:border-teal-400', 'hover:bg-teal-50/40');
+        if (idx === item.correct) {
+          btn.classList.add('bg-emerald-50', 'border-emerald-500');
+        } else if (idx === selectedIdx && !isCorrect) {
+          btn.classList.add('bg-rose-50', 'border-rose-400');
+        } else {
+          btn.classList.add('opacity-60');
+        }
+      });
+
+      const feedback = document.getElementById('quiz-feedback');
+      feedback.className = isCorrect
+        ? 'p-4 rounded-2xl border text-xs leading-relaxed bg-emerald-50 border-emerald-200 text-emerald-900'
+        : 'p-4 rounded-2xl border text-xs leading-relaxed bg-rose-50 border-rose-200 text-rose-900';
+      feedback.innerHTML = `<p class="font-bold mb-1">${isCorrect ? 'Jawaban Benar!' : 'Kurang Tepat'}</p><p>${item.explanation}</p>`;
+      feedback.classList.remove('hidden');
+
+      document.getElementById('btn-next-quiz').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function renderQuizResult() {
+      const total = quizQuestions.length;
+      document.getElementById('quiz-card').classList.add('hidden');
+      document.getElementById('quiz-progress-wrap').classList.add('hidden');
+      document.getElementById('quiz-result').classList.remove('hidden');
+
+      document.getElementById('quiz-final-score').textContent = `${quizState.score} / ${total} Benar`;
+      let msg = 'Terus pelajari ringkasan aturan di tab Beranda dan coba Simulasi COB untuk memperkuat pemahamanmu.';
+      if (quizState.score === total) {
+        msg = 'Sempurna! Kamu sudah menguasai konsep COB/KAPJ, KMK 1117/2025, dan Permenkes 3/2023 dengan sangat baik.';
+      } else if (quizState.score >= 3) {
+        msg = 'Bagus sekali! Pemahamanmu tentang koordinasi manfaat dan aturan selisih biaya sudah kuat.';
+      }
+      document.getElementById('quiz-final-msg').textContent = msg;
+
+      document.getElementById('quiz-review-list').innerHTML = quizState.answers.map((ans, i) => `
+        <div class="p-3 rounded-xl border ${ans.isCorrect ? 'bg-emerald-50/70 border-emerald-200' : 'bg-rose-50/70 border-rose-200'} flex items-center justify-between gap-2 text-xs">
+          <div>
+            <span class="font-bold text-slate-800">${i + 1}. ${ans.topic}</span>
+          </div>
+          <span class="font-bold ${ans.isCorrect ? 'text-emerald-700' : 'text-rose-700'}">${ans.isCorrect ? 'Benar' : 'Salah'}</span>
+        </div>
+      `).join('');
+
+      lucide.createIcons();
+    }
+
+    function showQuizMateri() {
+      document.getElementById('quiz-intro-materi').classList.remove('hidden');
+      document.getElementById('quiz-active-area').classList.add('hidden');
+      document.getElementById('btn-back-to-materi').classList.add('hidden');
+      document.getElementById('btn-restart-quiz').classList.add('hidden');
+    }
+
+    function startQuizView() {
+      document.getElementById('quiz-intro-materi').classList.add('hidden');
+      document.getElementById('quiz-active-area').classList.remove('hidden');
+      document.getElementById('btn-back-to-materi').classList.remove('hidden');
+      document.getElementById('btn-restart-quiz').classList.remove('hidden');
+      renderQuizQuestion();
+    }
+
+    function restartQuiz() {
+      quizState.currentIdx = 0;
+      quizState.score = 0;
+      quizState.answered = false;
+      quizState.answers = [];
+      startQuizView();
+    }
+
+    function formatRp(num) {
+      const safe = Number.isFinite(num) ? Math.max(0, Math.round(num)) : 0;
+      return 'Rp' + safe.toLocaleString('id-ID');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('app-toast');
+      document.getElementById('toast-msg').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(showToast.t);
+      showToast.t = setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    function openModal(title, htmlContent) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-body').innerHTML = htmlContent;
+      document.getElementById('app-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closeModal() {
+      document.getElementById('app-modal').classList.add('hidden');
+    }
+
+    // Navigation
+    function switchScreen(screenId) {
+      appState.activeScreen = screenId;
+      document.querySelectorAll('.screen-panel').forEach(el => {
+        el.classList.toggle('hidden', el.id !== screenId);
+      });
+      document.querySelectorAll('.desktop-tab').forEach(btn => {
+        const active = btn.dataset.screen === screenId;
+        btn.classList.toggle('tab-active', active);
+        btn.classList.toggle('text-slate-600', !active);
+        btn.classList.toggle('border-slate-200', !active);
+      });
+      document.querySelectorAll('.mobile-tab').forEach(btn => {
+        const active = btn.dataset.screen === screenId;
+        btn.classList.toggle('nav-mobile-active', active);
+        btn.classList.toggle('text-slate-500', !active);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Simulation Calculation
+    function updateSimulation() {
+      const isRJ = appState.serviceType === 'RJ';
+      const isKmk = !isRJ;
+      document.getElementById('kmk-inacbg-wrap').classList.toggle('hidden', !isKmk);
+      document.getElementById('pmk3-tier-wrap').classList.toggle('hidden', !isKmk);
+      document.getElementById('kmk-examples-wrap').classList.toggle('hidden', !isKmk);
+      document.getElementById('rj-info-wrap').classList.toggle('hidden', !isRJ);
+
+      document.getElementById('sim-total-min-label').textContent = isRJ ? 'Rp100 rb' : 'Rp1 jt';
+      document.getElementById('sim-total-mid-label').textContent = isRJ ? 'Rp1,5 jt' : 'Rp200 jt';
+      document.getElementById('sim-total-max-label').textContent = isRJ ? 'Rp3 jt' : 'Rp400 jt';
+
+      const total = Math.max(isRJ ? 100000 : 500000, Number(appState.totalBill) || 0);
+      let p1 = Math.min(total, Math.max(0, Number(appState.p1Coverage) || 0));
+      let kmkMaxBill = total;
+      let kmkMaxP2 = total;
+
+      if (isKmk) {
+        const ina = Math.max(1000000, Number(appState.inacbgTariff) || 10000000);
+        const bpjs75 = Math.floor(ina * 0.75);
+        kmkMaxBill = Math.floor(ina * 2.5);
+        kmkMaxP2 = kmkMaxBill - bpjs75;
+        p1 = Math.min(total, bpjs75);
+        document.getElementById('sim-inacbg-label').textContent = formatRp(ina);
+        document.getElementById('kmk-bpjs-cap').textContent = formatRp(bpjs75);
+        document.getElementById('kmk-rs-cap').textContent = formatRp(kmkMaxBill);
+      }
+
+      const totalRange = document.getElementById('sim-total-range');
+      const inacbgRange = document.getElementById('sim-inacbg-range');
+      const isTotalLocked = isKmk && appState.kmkCaseLocked;
+      totalRange.disabled = isTotalLocked;
+      totalRange.classList.toggle('opacity-60', isTotalLocked);
+      inacbgRange.disabled = isTotalLocked;
+      inacbgRange.classList.toggle('opacity-60', isTotalLocked);
+
+      appState.p1Coverage = p1;
+      const p1Range = document.getElementById('sim-p1-range');
+      p1Range.value = p1;
+      p1Range.disabled = isKmk;
+
+      const byTier = isKmk && appState.basis === 'pmk';
+      const tier = appState.pmk3Tier;
+      const k1 = Number(appState.inacbgTariff) || 10000000;
+      const k2 = Math.min(k1, Number(appState.pmk3K2) || 0);
+      const tierCap = { '2_to_1': k1 - k2, '1_to_vip': Math.floor(k1 * 0.75), '2_to_vip': k1 - k2 + Math.floor(k1 * 0.75) }[tier];
+      let tierExcess = 0;
+      if (byTier) {
+        p1 = Math.min(total, tier === '1_to_vip' ? k1 : k2);
+        appState.p1Coverage = p1;
+        p1Range.value = p1;
+      }
+      const remainder = Math.max(0, total - p1);
+      let oop = 0;
+      let oopNote = 'Rp0 — Seluruh selisih biaya masuk dalam batas plafon penjamin';
+      let p2 = remainder;
+
+      let rjExcess = 0;
+      if (isRJ) {
+        const rjMax = 400000;
+        p2 = Math.min(remainder, rjMax);
+        rjExcess = Math.max(0, remainder - rjMax);
+        oop = 0;
+        if (rjExcess > 0) {
+          oopNote = `Rp0 — Kelebihan ${formatRp(rjExcess)} di atas Rp400.000 tidak boleh dipungut RS`;
+        } else {
+          oopNote = 'Rp0 — Selisih masuk batas maks. Rp400.000,00 per episode (PMK 3/2023)';
+        }
+      } else {
+        p2 = Math.min(remainder, kmkMaxP2);
+        oop = Math.max(0, remainder - p2);
+        if (oop > 0) {
+          oopNote = 'Selisih di atas batas maks. 250% tarif JKN (KMK 1117/2025)';
+        } else {
+          oopNote = 'Rp0 — Selisih tertutup penuh oleh asuransi tambahan (maks. 175% tarif JKN)';
+        }
+      }
+
+      const violated = isRJ && rjExcess > 0;
+      appState.rjExcess = violated ? rjExcess : 0;
+      if (!violated) appState.rjWarned = false;
+      document.getElementById('rj-violation').classList.toggle('hidden', !violated);
+      if (violated) {
+        document.getElementById('rj-v-total').textContent = formatRp(total);
+        document.getElementById('rj-v-max').textContent = formatRp(p1 + 400000);
+        document.getElementById('rj-v-excess').textContent = formatRp(rjExcess);
+      }
+      const badge = document.getElementById('out-total-badge');
+      ['bg-emerald-500/20', 'text-emerald-300'].forEach(c => badge.classList.toggle(c, !violated));
+      ['bg-rose-600', 'text-white'].forEach(c => badge.classList.toggle(c, violated));
+      const box = document.getElementById('out-reg-banner').parentElement;
+      ['bg-slate-800/80', 'border-slate-700', 'text-slate-300'].forEach(c => box.classList.toggle(c, !violated));
+      ['bg-rose-950', 'border-rose-500', 'text-rose-100'].forEach(c => box.classList.toggle(c, violated));
+
+      if (byTier) {
+        p2 = Math.min(remainder, tierCap);
+        oop = 0;
+        tierExcess = remainder - p2;
+        oopNote = tierExcess > 0
+          ? `Rp0 — Kelebihan ${formatRp(tierExcess)} di atas batas selisih tidak boleh dipungut RS`
+          : 'Rp0 — Selisih ditanggung asuransi tambahan';
+      }
+
+      // Labels
+      const preset = scenarioPresets.naik_kelas;
+      const tierLabelMap = {
+        '2_to_1': 'Kelas 2 → Kelas 1',
+        '1_to_vip': 'Kelas 1 → VIP/VVIP',
+        '2_to_vip': 'Kelas 2 → VIP/VVIP'
+      };
+      const selectedTierText = tierLabelMap[appState.pmk3Tier] || 'Kelas 1 → di atas Kelas 1 (VIP)';
+
+      document.getElementById('sim-total-label').textContent = formatRp(total);
+      document.getElementById('sim-p1-label').textContent = formatRp(p1);
+      document.getElementById('sim-p1-title').textContent = isRJ
+        ? 'Jaminan Penjamin Pertama (Tarif INA-CBG Rawat Jalan JKN)'
+        : preset.p1Label;
+      document.getElementById('out-p1-name').textContent = `Penjamin Pertama (${preset.p1Short})`;
+      document.getElementById('out-p1-val').textContent = formatRp(p1);
+      document.getElementById('out-p2-note').textContent = isRJ
+        ? 'Selisih biaya poli eksekutif maks. Rp400.000,00/episode (PMK 3/2023)'
+        : 'Menutup selisih biaya di luar paket dasar';
+      document.getElementById('out-p2-val').textContent = formatRp(p2);
+
+      if (isRJ && rjExcess > 0) {
+        document.getElementById('out-reg-banner').textContent = `Peringatan PMK 3/2023 Pasal 48: Rumah sakit TIDAK BOLEH memungut selisih biaya melebihi Rp400.000,00 per episode! Kelebihan ${formatRp(rjExcess)} di atas batas maksimal (${formatRp(p1 + 400000)}) tidak sah ditagihkan.`;
+      } else if (isRJ) {
+        document.getElementById('out-reg-banner').textContent = `Sesuai PMK 3/2023 Pasal 48: Selisih biaya ${formatRp(p2)} masih dalam batas maksimal Rp400.000,00 per episode (maks. tagihan RS = INA-CBG + Rp400.000 = ${formatRp(p1 + 400000)}).`;
+      } else if (total > kmkMaxBill) {
+        document.getElementById('out-reg-banner').textContent = `Naik Kelas (${selectedTierText}) — Peringatan KMK 1117/2025: Tagihan (${formatRp(total)}) melebihi batas maks. 250% tarif JKN (${formatRp(kmkMaxBill)}).`;
+      } else {
+        document.getElementById('out-reg-banner').textContent = `Naik Kelas (${selectedTierText}) — Rumus KMK 1117/2025: Tagihan dalam batas maks. 250% tarif JKN (${formatRp(kmkMaxBill)}). BPJS 75%, Asuransi Tambahan maks. 175% (${formatRp(kmkMaxP2)}).`;
+      }
+
+      document.getElementById('out-oop-val').textContent = formatRp(oop);
+      document.getElementById('out-oop-note').textContent = oopNote;
+
+      // Stacked Bar widths
+      const p1Pct = total > 0 ? (p1 / total) * 100 : 0;
+      const p2Pct = total > 0 ? (p2 / total) * 100 : 0;
+      const oopPct = total > 0 ? (oop / total) * 100 : 0;
+      document.getElementById('out-total-badge').textContent = p1 + p2 + oop < total ? 'Ada kelebihan tidak sah' : 'Total = 100% Tagihan';
+      document.getElementById('bar-p1').style.width = p1Pct.toFixed(1) + '%';
+      document.getElementById('bar-p2').style.width = p2Pct.toFixed(1) + '%';
+      document.getElementById('bar-oop').style.width = oopPct.toFixed(1) + '%';
+
+      document.getElementById('k2-wrap').classList.toggle('hidden', !byTier || tier === '1_to_vip');
+      document.getElementById('sim-k2-label').textContent = formatRp(k2);
+      document.getElementById('kmk-bpjs-cap').parentElement.parentElement.classList.toggle('hidden', byTier);
+      document.querySelector('label[for="sim-inacbg-range"]').textContent = byTier ? 'Tarif INA-CBG Kelas 1' : 'Tarif Dasar JKN / INA-CBG (KMK 1117/2025)';
+      if (byTier) {
+        const formula = {
+          '2_to_1': `selisih tarif Kelas 1 dan 2 = ${formatRp(tierCap)}`,
+          '1_to_vip': `75% tarif Kelas 1 = ${formatRp(tierCap)}`,
+          '2_to_vip': `selisih Kelas 1 dan 2 + 75% Kelas 1 = ${formatRp(tierCap)}`
+        }[tier];
+        document.getElementById('sim-p1-title').textContent = `Jaminan BPJS (Tarif INA-CBG Kelas ${tier === '1_to_vip' ? 1 : 2})`;
+        document.getElementById('out-p2-note').textContent = `Batas selisih: ${formula}`;
+        document.getElementById('out-reg-banner').textContent = `${selectedTierText} — PMK 3/2023 Pasal 48: batas selisih biaya adalah ${formula}.` + (tierExcess > 0 ? ` Kelebihan ${formatRp(tierExcess)} tidak boleh dipungut.` : '');
+      }
+      const over = violated || tierExcess > 0;
+      ['bg-emerald-500/20', 'text-emerald-300'].forEach(c => badge.classList.toggle(c, !over));
+      ['bg-rose-600', 'text-white'].forEach(c => badge.classList.toggle(c, over));
+      ['bg-slate-800/80', 'border-slate-700', 'text-slate-300'].forEach(c => box.classList.toggle(c, !over));
+      ['bg-rose-950', 'border-rose-500', 'text-rose-100'].forEach(c => box.classList.toggle(c, over));
+    }
+
+    // Claims Renderer
+    function renderClaims() {
+      const container = document.getElementById('claims-container');
+      const filtered = claimsData.filter(c => appState.claimFilter === 'all' || c.status === appState.claimFilter);
+
+      container.innerHTML = filtered.map((c, idx) => {
+        const badgeClass = c.status === 'done'
+          ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+          : 'bg-amber-50 text-amber-700 border-amber-200';
+
+        const stepsHtml = c.steps.map(st => {
+          const dot = st.done
+            ? '<span class="w-3 h-3 rounded-full bg-emerald-500 shrink-0 mt-1"></span>'
+            : st.active
+              ? '<span class="w-3 h-3 rounded-full bg-amber-500 ring-4 ring-amber-100 shrink-0 mt-1"></span>'
+              : '<span class="w-3 h-3 rounded-full bg-slate-300 shrink-0 mt-1"></span>';
+          const infoHtml = st.info ? `<p class="text-[11px] text-amber-700 bg-amber-50 px-2 py-1 rounded-lg mt-1">${st.info}</p>` : '';
+          return `<div class="flex items-start gap-2.5">${dot}<div><p class="text-xs font-semibold text-slate-800">${st.label}</p>${infoHtml}</div></div>`;
+        }).join('');
+
+        const rowsHtml = c.breakdown.map(b => `
+          <div class="grid grid-cols-12 gap-2 py-2 border-b border-slate-100 text-xs items-center">
+            <div class="col-span-12 sm:col-span-5 font-medium text-slate-800">${b.item}</div>
+            <div class="col-span-4 sm:col-span-2 text-teal-700 font-semibold">${formatRp(b.p1)}</div>
+            <div class="col-span-4 sm:col-span-3 text-sky-700 font-semibold">${formatRp(b.p2)}</div>
+            <div class="col-span-4 sm:col-span-2 text-amber-700 font-semibold">${formatRp(b.oop)}</div>
+          </div>
+        `).join('');
+
+        return `
+          <div class="rounded-2xl border border-slate-200 p-4 bg-slate-50/50">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-mono font-bold text-slate-500">${c.id}</span>
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${badgeClass}">${c.statusLabel}</span>
+                </div>
+                <h3 class="text-sm font-bold text-slate-900 mt-1">${c.hospital}</h3>
+                <p class="text-xs text-slate-500">${c.date} &bull; Total Tagihan: <strong class="text-slate-800">${formatRp(c.total)}</strong></p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" class="btn-ask-claim text-xs font-semibold px-3 py-1.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700" data-id="${c.id}">Tanya Klaim</button>
+                <button type="button" class="btn-dl-recap text-xs font-semibold px-3 py-1.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white" data-id="${c.id}">Rekap</button>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-3.5 border border-slate-200 space-y-2.5 mb-3">
+              ${stepsHtml}
+            </div>
+
+            <button type="button" class="btn-toggle-acc w-full flex items-center justify-between text-xs font-bold text-teal-800 bg-teal-50/70 hover:bg-teal-100/70 px-3.5 py-2.5 rounded-xl transition" data-target="acc-${idx}">
+              <span>Lihat Rincian Pembagian Biaya (Penjamin 1, Penjamin 2, Selisih Peserta)</span>
+              <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            </button>
+            <div id="acc-${idx}" class="${idx === 0 ? '' : 'hidden'} mt-2 bg-white rounded-xl p-3 border border-slate-200">
+              <div class="hidden sm:grid grid-cols-12 gap-2 pb-1.5 border-b border-slate-200 text-[11px] font-bold text-slate-500">
+                <div class="col-span-5">Komponen Biaya</div>
+                <div class="col-span-2">Penjamin 1</div>
+                <div class="col-span-3">Penjamin 2</div>
+                <div class="col-span-2">Peserta</div>
+              </div>
+              ${rowsHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // Event Listeners
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      updateSimulation();
+      renderClaims();
+
+      // Nav tabs
+      document.querySelectorAll('.desktop-tab, .mobile-tab').forEach(btn => {
+        btn.addEventListener('click', () => switchScreen(btn.dataset.screen));
+      });
+
+      // Initialize Quiz (Start on Materi view)
+      showQuizMateri();
+
+      document.getElementById('btn-start-quiz').addEventListener('click', () => {
+        restartQuiz();
+      });
+
+      document.getElementById('btn-back-to-materi').addEventListener('click', () => {
+        showQuizMateri();
+      });
+
+      document.getElementById('quiz-options').addEventListener('click', (e) => {
+        const btn = e.target.closest('.quiz-opt-btn');
+        if (btn) handleQuizAnswer(Number(btn.dataset.idx));
+      });
+
+      document.getElementById('btn-next-quiz').addEventListener('click', () => {
+        if (quizState.currentIdx < quizQuestions.length - 1) {
+          quizState.currentIdx += 1;
+          renderQuizQuestion();
+        } else {
+          renderQuizResult();
+        }
+      });
+
+      document.getElementById('btn-restart-quiz').addEventListener('click', restartQuiz);
+      document.getElementById('btn-retry-quiz').addEventListener('click', restartQuiz);
+
+      // Quick actions
+      document.getElementById('qa-simulasi').addEventListener('click', () => switchScreen('screen-2'));
+      document.getElementById('qa-kuis').addEventListener('click', () => switchScreen('screen-5'));
+
+      document.getElementById('qa-compare').addEventListener('click', () => {
+        openModal('Perbandingan KMK 1117/2025 vs Permenkes 3/2023', `
+          <div class="space-y-2.5 text-xs">
+            <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-200">
+              <p class="font-bold text-indigo-900">1. KMK No. HK.01.07/MENKES/1117/2025 (KAPJ)</p>
+              <p class="text-indigo-800 mt-0.5">Mengatur koordinasi dengan asuransi tambahan: RS menagih maks. 250% tarif JKN, BPJS membayar 75% tarif JKN, dan asuransi tambahan menutup selisih maks. 175% tarif JKN.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-amber-50 border border-amber-200">
+              <p class="font-bold text-amber-900">2. Permenkes No. 3 Tahun 2023 (Pasal 48)</p>
+              <p class="text-amber-800 mt-0.5">Mengatur standar tarif INA-CBG dan aturan naik kelas: hanya Kelas 1 &amp; 2 yang boleh naik kelas (Kelas 3 &amp; PBI dilarang). Selisih Kelas 1 ke VIP maks. +75% tarif INA-CBG Kelas 1.</p>
+            </div>
+          </div>
+        `);
+      });
+
+      document.getElementById('qa-kamus').addEventListener('click', () => {
+        openModal('Kamus Istilah & FAQ Singkat', `
+          <div class="space-y-2.5 text-xs">
+            <p><strong>COB (Coordination of Benefits):</strong> Koordinasi manfaat antar dua atau lebih penjamin agar total santunan tidak melebihi 100% biaya medis aktual.</p>
+            <p><strong>KAPJ (Koordinasi Antar Penyelenggara Jaminan):</strong> Kerangka resmi koordinasi antara BPJS Kesehatan, asuransi kesehatan tambahan, dan rumah sakit agar pembagian selisih biaya berjalan satu pintu.</p>
+            <p><strong>KMK No. HK.01.07/MENKES/1117/2025:</strong> Pedoman Kemenkes (berlaku Nov 2025, mencabut KMK 1366/2024) yang menetapkan RS menagih maks. 250% tarif JKN, BPJS membayar 75% tarif JKN, dan asuransi tambahan menanggung selisih maks. 175% tarif JKN.</p>
+            <p><strong>Permenkes No. 3 Tahun 2023 (Pasal 48):</strong> Mengatur standar tarif JKN (INA-CBG &amp; Kapitasi) serta batas selisih biaya naik kelas: Kelas 1 ke VIP maks. 75% tarif INA-CBG Kelas 1, sedangkan peserta Kelas 3 &amp; PBI tidak dapat naik kelas.</p>
+            <p><strong>INA-CBG's:</strong> Tarif paket layanan kesehatan rumah sakit yang dibayarkan oleh BPJS Kesehatan.</p>
+            <p><strong>DPM (Dewan Penasihat Medis):</strong> Tim dokter/ahli independen yang menelaah kesesuaian tindakan medis dengan <em>clinical pathway</em>.</p>
+          </div>
+        `);
+      });
+
+      document.getElementById('btn-open-exclusions').addEventListener('click', () => {
+        openModal('Ringkasan Pengecualian & Ketentuan Polis', `
+          <ul class="list-disc pl-4 space-y-1.5 text-xs text-slate-700">
+            <li><strong>Kondisi Pre-Existing:</strong> Penyakit yang sudah ada sebelum polis aktif mengikuti masa tunggu/pengecualian maksimal 6 bulan sesuai ketentuan polis.</li>
+            <li><strong>Perawatan Non-Medis / Kosmetik:</strong> Tindakan estetika tanpa indikasi medis tidak ditanggung baik oleh JKN maupun asuransi komersial.</li>
+            <li><strong>Penyesuaian Premi (Repricing):</strong> Maksimal 1 kali per tahun dengan pemberitahuan tertulis minimal 30 hari sebelumnya.</li>
+          </ul>
+        `);
+      });
+
+      document.getElementById('btn-notif').addEventListener('click', () => {
+        openModal('Notifikasi & Pengingat Regulasi', `
+          <div class="space-y-2.5 text-xs">
+            <div class="p-3 rounded-xl bg-teal-50 border border-teal-200">
+              <p class="font-bold text-teal-900">Transparansi Selisih Biaya (KMK 1117/2025)</p>
+              <p class="text-teal-800 mt-0.5">Rumah sakit dan asuransi tambahan wajib menyampaikan ketentuan selisih biaya sebelum pelayanan diberikan.</p>
+            </div>
+            <div class="p-3 rounded-xl bg-amber-50 border border-amber-200">
+              <p class="font-bold text-amber-900">Hak Naik Kelas (PMK 3/2023 Pasal 48)</p>
+              <p class="text-amber-800 mt-0.5">Peserta Kelas 1 dan 2 diperkenankan naik kelas dengan batas selisih sesuai ketentuan; Kelas 3 &amp; PBI tidak dapat naik kelas.</p>
+            </div>
+          </div>
+        `);
+      });
+
+      document.getElementById('btn-toggle-plan').addEventListener('click', (e) => {
+        appState.planIsKmk = !appState.planIsKmk;
+        e.target.textContent = appState.planIsKmk ? 'KMK 1117/2025 (KAPJ)' : 'PMK 3/2023 (Pasal 48)';
+        document.getElementById('plan-desc').textContent = appState.planIsKmk
+          ? 'Skema KMK 1117/2025 aktif: BPJS Kesehatan menanggung 75% tarif JKN dan asuransi tambahan menutup selisih hingga 175% tarif JKN (maks. tagihan RS 250%).'
+          : 'Acuan Permenkes 3/2023 Pasal 48: hanya Kelas 1 & 2 yang boleh naik kelas, dengan batas selisih Kelas 1 ke VIP maksimal +75% tarif INA-CBG Kelas 1.';
+        showToast('Acuan regulasi ringkasan polis diperbarui');
+      });
+
+      // Screen 2 controls
+      document.getElementById('btn-svc-ri').addEventListener('click', () => {
+        appState.serviceType = 'RI';
+        appState.kmkCaseLocked = false;
+        document.getElementById('btn-svc-ri').className = 'svc-btn py-2 text-xs font-bold rounded-lg bg-white text-teal-700 shadow-sm transition';
+        document.getElementById('btn-svc-rj').className = 'svc-btn py-2 text-xs font-semibold rounded-lg text-slate-600 transition';
+        const tr = document.getElementById('sim-total-range');
+        const pr = document.getElementById('sim-p1-range');
+        tr.min = 1000000; tr.max = 400000000; tr.step = 1;
+        pr.min = 0; pr.max = 400000000; pr.step = 1;
+        const p = scenarioPresets.naik_kelas;
+        appState.inacbgTariff = p.inacbg;
+        appState.totalBill = p.total;
+        appState.p1Coverage = p.p1;
+        document.getElementById('sim-inacbg-range').value = p.inacbg;
+        tr.value = p.total;
+        pr.value = p.p1;
+        updateSimulation();
+      });
+
+      document.getElementById('btn-svc-rj').addEventListener('click', () => {
+        appState.serviceType = 'RJ';
+        appState.kmkCaseLocked = false;
+        document.getElementById('btn-svc-rj').className = 'svc-btn py-2 text-xs font-bold rounded-lg bg-white text-teal-700 shadow-sm transition';
+        document.getElementById('btn-svc-ri').className = 'svc-btn py-2 text-xs font-semibold rounded-lg text-slate-600 transition';
+        const tr = document.getElementById('sim-total-range');
+        const pr = document.getElementById('sim-p1-range');
+        tr.min = 100000; tr.max = 3000000; tr.step = 50000;
+        pr.min = 0; pr.max = 3000000; pr.step = 50000;
+        appState.totalBill = 700000;
+        appState.p1Coverage = 300000;
+        tr.value = 700000;
+        pr.value = 300000;
+        updateSimulation();
+      });
+
+      document.querySelectorAll('.kmk-case-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const c = kmkCasePresets[btn.dataset.case];
+          if (!c) return;
+          document.querySelectorAll('.kmk-case-btn').forEach(b => {
+            b.classList.remove('bg-amber-600', 'text-white', 'border-amber-600');
+            b.classList.add('bg-white', 'text-slate-800', 'border-amber-300');
+          });
+          btn.classList.remove('bg-white', 'text-slate-800', 'border-amber-300');
+          btn.classList.add('bg-amber-600', 'text-white', 'border-amber-600');
+
+          appState.serviceType = 'RI';
+          appState.basis = 'kmk';
+          appState.kmkCaseLocked = true;
+          appState.pmk3K2 = Math.round(c.inacbg * 0.000008) * 100000;
+          document.getElementById('sim-k2-range').value = appState.pmk3K2;
+          appState.inacbgTariff = c.inacbg;
+          appState.totalBill = c.total;
+          const tr = document.getElementById('sim-total-range');
+          const ir = document.getElementById('sim-inacbg-range');
+          const pr = document.getElementById('sim-p1-range');
+          tr.min = 1000000; tr.max = 400000000; tr.step = 1;
+          pr.min = 0; pr.max = 400000000; pr.step = 1;
+          ir.value = c.inacbg;
+          tr.value = c.total;
+          document.getElementById('kmk-case-note').innerHTML = `<strong>${c.title}:</strong> ${c.desc}`;
+          updateSimulation();
+          showToast(`${c.title} dimuat ke simulasi`);
+        });
+      });
+
+      document.getElementById('sim-inacbg-range').addEventListener('input', (e) => {
+        if (appState.kmkCaseLocked) return;
+        appState.inacbgTariff = Number(e.target.value);
+        updateSimulation();
+      });
+
+      document.getElementById('sim-pmk3-tier').addEventListener('change', (e) => {
+        appState.pmk3Tier = e.target.value;
+        appState.basis = 'pmk';
+        appState.kmkCaseLocked = false;
+        updateSimulation();
+      });
+
+      document.getElementById('sim-total-range').addEventListener('input', (e) => {
+        if (appState.kmkCaseLocked) return;
+        appState.totalBill = Number(e.target.value);
+        updateSimulation();
+      });
+
+      document.getElementById('sim-p1-range').addEventListener('input', (e) => {
+        appState.p1Coverage = Number(e.target.value);
+        updateSimulation();
+      });
+
+      document.getElementById('btn-reset-sim').addEventListener('click', () => {
+        document.querySelectorAll('.kmk-case-btn').forEach(b => {
+          b.classList.remove('bg-amber-600', 'text-white', 'border-amber-600');
+          b.classList.add('bg-white', 'text-slate-800', 'border-amber-300');
+        });
+        document.getElementById('kmk-case-note').textContent = 'Pilih salah satu contoh kasus di atas untuk melihat pembagian biaya riil sesuai Lampiran III KMK 1117/2025.';
+        appState.serviceType = 'RI';
+        appState.kmkCaseLocked = false;
+        appState.inacbgTariff = 10000000;
+        appState.totalBill = 15000000;
+        appState.p1Coverage = 7500000;
+        document.getElementById('sim-inacbg-range').value = 10000000;
+        document.getElementById('sim-total-range').value = 15000000;
+        document.getElementById('sim-p1-range').value = 7500000;
+        document.getElementById('btn-svc-ri').click();
+        showToast('Simulasi dikembalikan ke pengaturan awal');
+      });
+
+      // Screen 4 controls
+      document.querySelectorAll('.claim-filter').forEach(btn => {
+        btn.addEventListener('click', () => {
+          appState.claimFilter = btn.dataset.filter;
+          document.querySelectorAll('.claim-filter').forEach(b => {
+            const active = b.dataset.filter === appState.claimFilter;
+            b.className = active
+              ? 'claim-filter px-3 py-1 text-xs font-bold rounded-lg bg-white text-teal-700 shadow-sm'
+              : 'claim-filter px-3 py-1 text-xs font-semibold rounded-lg text-slate-600';
+          });
+          renderClaims();
+        });
+      });
+
+      document.getElementById('claims-container').addEventListener('click', (e) => {
+        const accBtn = e.target.closest('.btn-toggle-acc');
+        if (accBtn) {
+          const target = document.getElementById(accBtn.dataset.target);
+          if (target) target.classList.toggle('hidden');
+          return;
+        }
+        const askBtn = e.target.closest('.btn-ask-claim');
+        if (askBtn) {
+          openModal(`Ajukan Pertanyaan Klaim (${askBtn.dataset.id})`, `
+            <div class="space-y-3 text-xs">
+              <p class="text-slate-600">Kirim pertanyaan terkait hasil Telaah Utilisasi atau selisih tagihan ke tim layanan peserta.</p>
+              <textarea id="claim-question-input" rows="3" placeholder="Tulis pertanyaan Anda di sini..." class="w-full p-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-600"></textarea>
+              <button id="btn-send-claim-q" type="button" class="w-full py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold">Kirim Pertanyaan</button>
+            </div>
+          `);
+          document.getElementById('btn-send-claim-q').addEventListener('click', () => {
+            closeModal();
+            showToast('Simulasi: pertanyaan tidak benar-benar dikirim');
+          });
+          return;
+        }
+        const dlBtn = e.target.closest('.btn-dl-recap');
+        if (dlBtn) {
+          openModal(`Rekap Penjaminan (${dlBtn.dataset.id})`, `
+            <div class="space-y-2 text-xs">
+              <p class="text-slate-600">Ringkasan resmi pembagian biaya COB siap disimpan sebagai arsip pribadi.</p>
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 font-mono text-[11px]">
+                ID Klaim: ${dlBtn.dataset.id}<br/>
+                Status: Terverifikasi KAPJ (KMK 1117/2025 &amp; PMK 3/2023)<br/>
+                Total Pembayaran Penjamin: &le; 100% Tagihan RS
+              </div>
+              <button id="btn-confirm-dl" type="button" class="w-full py-2 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold">Simpan Salinan Rekap</button>
+            </div>
+          `);
+          document.getElementById('btn-confirm-dl').addEventListener('click', () => {
+            closeModal();
+            showToast('Simulasi: tidak ada berkas yang disimpan');
+          });
+        }
+      });
+
+      // Jendela peringatan: muncul sekali saat slider dilepas di atas batas
+      ['sim-total-range', 'sim-p1-range'].forEach(id => document.getElementById(id).addEventListener('change', () => {
+        if (!appState.rjExcess || appState.rjWarned) return;
+        appState.rjWarned = true;
+        openModal('Peringatan Pelanggaran', `
+          <div class="p-3 rounded-xl bg-rose-50 border border-rose-300 text-rose-900 text-xs leading-relaxed">
+            <p class="font-bold">Permenkes 3/2023 Pasal 48</p>
+            <p class="mt-1">Rumah sakit tidak boleh memungut selisih biaya di atas Rp400.000,00 per episode. Kelebihan <strong>${formatRp(appState.rjExcess)}</strong> tidak boleh ditagihkan.</p>
+          </div>`);
+        document.getElementById('btn-close-modal').focus();
+      }));
+
+      document.getElementById('sim-k2-range').addEventListener('input', (e) => {
+        appState.pmk3K2 = Number(e.target.value);
+        updateSimulation();
+      });
+      document.getElementById('btn-reset-sim').addEventListener('click', () => {
+        appState.basis = 'pmk';
+        document.getElementById('sim-pmk3-tier').value = appState.pmk3Tier = '1_to_vip';
+        document.getElementById('sim-k2-range').value = appState.pmk3K2 = 8000000;
+        updateSimulation();
+      });
+
+      // Modal close
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+      document.getElementById('btn-close-modal').addEventListener('click', closeModal);
+      document.getElementById('app-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'app-modal') closeModal();
+      });
+    });
+  </script>
+</body>
+</html>
